@@ -1,1 +1,1 @@
-footer
+All rights reserved
